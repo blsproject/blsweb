@@ -76,8 +76,8 @@ export default function AboutPage({ embedded = false, admin = false, splashStyle
             />
           )}
           <div className="space-y-4 text-[16px] leading-[1.75] text-zinc-700 sm:text-[17px]">
-            <EditableText page="about" k="creatorIntro" className="block" fallback={CREATOR_INTRO}>
-              <p>
+            <p>
+              <EditableText page="about" k="creatorIntro" fallback={CREATOR_INTRO}>
                 Hi, I’m Joe — a LEGO® builder and collector (okay, hoarder) living in the beautiful Finger Lakes region
                 of upstate New York. Brick Label Studio started because I was tired of juggling formats just to label my
                 own collection. Between{" "}
@@ -87,9 +87,12 @@ export default function AboutPage({ embedded = false, admin = false, splashStyle
                 for small drawers and Avery sheets for big overflow bins, I wanted one tool that could print in bulk
                 and output the same part at any size. I figured I couldn’t be the only builder running into that headache,
                 so I asked around… and here we are!
-              </p>
-            </EditableText>
-            <p className="clear-left">
+              </EditableText>{" "}
+              <EditableText page="about" k="sortingText" fallback={SORTING_TEXT}>
+                If you’re sorting a collection of your own—whether it’s a few desktop bins, a wall of drawers, or a
+                warehouse full of BrickLink stock—I hope you find it useful and that it saves you some serious time.
+              </EditableText>
+            </p>
               <EditableImage
                 page="about"
                 k="sortingPhoto"
@@ -97,16 +100,9 @@ export default function AboutPage({ embedded = false, admin = false, splashStyle
                 alt="Sorting drawers for a LEGO parts collection"
                 width={600}
                 height={511}
-                wrapperClassName="float-right mb-3 ml-4 mt-1 sm:mb-4 sm:ml-6"
+                wrapperClassName="clear-left float-right mb-4 ml-5 mt-1 sm:mb-6 sm:ml-8"
                 className="h-auto w-[164.16px] object-contain sm:w-[290.7px]"
               />
-              <span className={splashStyled ? "relative top-1" : undefined}>
-                <EditableText page="about" k="sortingText" fallback={SORTING_TEXT}>
-                  If you’re sorting a collection of your own—whether it’s a few desktop bins, a wall of drawers, or a
-                  warehouse full of BrickLink stock—I hope you find it useful and that it saves you some serious time.
-                </EditableText>
-              </span>
-            </p>
             <h2 className="text-[23px] font-semibold tracking-tight text-[#186bb0]">Share your thoughts</h2>
             <div>
               <EditableText page="about" k="feedback" fallback={FEEDBACK_TEXT}>
