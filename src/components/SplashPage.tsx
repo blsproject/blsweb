@@ -107,7 +107,7 @@ export default function SplashPage() {
             <div className="hero-copy">
               <p className="eyebrow"><span className="eyebrow-dot" /> Free label maker for your LEGO® collection</p>
               <h1><span className="hero-brick-word">Every brick</span><br /><em>gets a home.</em></h1>
-              <p className="hero-lede">Create custom labels for every bin, box, drawer, or bag in your collection.</p>
+              <p className="hero-lede">Create, customize, and batch-print sharp storage labels for any setup—from a handful of desktop bins to an entire sorting wall or BrickLink store.</p>
               <div className="hero-actions">
                 <a className="button-primary" href="#how-it-works">See how it works <ArrowDown size={18} /></a>
               </div>
