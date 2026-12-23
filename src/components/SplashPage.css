@@ -324,7 +324,7 @@ html:has(.splash-page){background:#fff}
 .splash-page .how-section-wide .step-pager{justify-content:center;margin:18px 0 0;padding:12px 10px 0;border-top:1px solid #e3ebf2}
 .splash-page .member-feature-panel ul[hidden]{display:none!important}
 .splash-page .member-feature-panel .membership-link{display:inline-flex;padding:10px 0 0;font-size:13px}
-.splash-page .member-feature-panel .member-feature-extra{margin-top:12px;padding-top:12px;border-top:1px solid #dbe6ee}
+.splash-page .member-feature-panel .member-feature-extra{margin-top:11px;padding-top:0;border-top:0}
 
 /* Keep the homepage sections visually connected instead of over-spaced. */
 .splash-page .how-section{padding-top:76px;padding-bottom:78px}
