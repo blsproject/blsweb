@@ -1,4 +1,4 @@
-import { Printer, Tag, Boxes, FileText, Store, Package, Layers, Scissors, type LucideIcon } from "lucide-react";
+import { Printer, Tag, Boxes, FileText, Store, Package, Layers, type LucideIcon } from "lucide-react";
 import { InfoPage, A, InfoH2, P } from "@/components/InfoPage";
 import { SUPPORT_EMAIL } from "@/lib/support";
 import { EditableText, PageContentProvider } from "@/components/EditableContent";
@@ -112,14 +112,6 @@ const SHOP_ITEMS: ShopItem[] = [
     imageAlt: "Drawer dividers and organizer trays",
   },
   {
-    id: "parts-picking-tools",
-    contentKey: "PickingTools",
-    name: "Parts-Picking Tools",
-    blurb: "Tweezers and scoop tools make it easier to retrieve tiny pieces from deep bins.",
-    query: "precision tweezers small parts scoop tool",
-    icon: Scissors,
-  },
-  {
     id: "brother-label-tape",
     contentKey: "TzeTape",
     name: "Brother TZe Label Tape",
@@ -158,8 +150,8 @@ const SHOP_CATEGORIES: ShopCategory[] = [
     items: [
       SHOP_ITEMS[1],
       SHOP_ITEMS[3],
+      SHOP_ITEMS[7],
       SHOP_ITEMS[8],
-      SHOP_ITEMS[9],
     ],
   },
   {
@@ -172,7 +164,6 @@ const SHOP_CATEGORIES: ShopCategory[] = [
       SHOP_ITEMS[2],
       SHOP_ITEMS[5],
       SHOP_ITEMS[6],
-      SHOP_ITEMS[7],
     ],
   },
   {
