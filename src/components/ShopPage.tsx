@@ -48,7 +48,7 @@ const SHOP_ITEMS: ShopItem[] = [
     blurb: "Stackable bins and drawer cabinets keep loose parts sorted, visible, and close at hand.",
     query: "small parts storage bins stackable drawer organizer",
     icon: Boxes,
-    image: "https://flxbricks.com/wp-content/uploads/2026/12/arko-mills.webp",
+    image: "/supplies/arko-mills.webp",
     imageAlt: "Arko Mills parts storage bins",
   },
   {
@@ -58,7 +58,7 @@ const SHOP_ITEMS: ShopItem[] = [
     blurb: "Handheld label makers for shelves, drawers, and bin fronts.",
     query: "Brother P-touch label maker",
     icon: Printer,
-    image: "https://flxbricks.com/wp-content/uploads/2026/12/brother-printer.jpg",
+    image: "/supplies/brother-printer.jpg",
     imageAlt: "Brother P-touch handheld label maker",
   },
   {
@@ -84,6 +84,8 @@ const SHOP_ITEMS: ShopItem[] = [
     blurb: "Sturdier paper for printed labels, dividers, and custom sorting cards.",
     query: "white cardstock printer paper inkjet laser",
     icon: FileText,
+    image: "/supplies/cardstock.avif",
+    imageAlt: "Printable cardstock paper",
   },
   {
     id: "stackable-sorting-sifters",
@@ -116,7 +118,7 @@ const SHOP_ITEMS: ShopItem[] = [
     blurb: "Laminated 12 mm tape in black on white for crisp, durable labels.",
     query: "Brother TZe 12mm label tape",
     icon: Tag,
-    image: "https://flxbricks.com/wp-content/uploads/2026/12/brother-tape-ss.webp",
+    image: "/supplies/brother-tape-ss.webp",
     imageAlt: "Brother TZe label tape cartridges",
   },
   {
@@ -126,7 +128,7 @@ const SHOP_ITEMS: ShopItem[] = [
     blurb: "Blank sheets for inkjet and laser printers, cut to match your layout.",
     query: "Avery printer label sheets",
     icon: FileText,
-    image: "https://flxbricks.com/wp-content/uploads/2026/12/avery-labels.jpg",
+    image: "/supplies/avery-labels.jpg",
     imageAlt: "Avery printable label sheets",
   },
 ];
