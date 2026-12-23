@@ -235,7 +235,7 @@ export default function SplashPage() {
                 <span className="membership-label">OPTIONAL FREE ACCOUNT</span><h3>Member</h3><p className="membership-price">More room for your collection</p>
                 <div className="member-feature-panel" id="member-feature-list">
                   <ul>{MEMBER_FEATURES.slice(0, 3).map((feature) => <li key={feature}><Check size={15} aria-hidden="true" /><span>{feature}</span></li>)}</ul>
-                  <button className="membership-link" type="button" aria-expanded={memberFeaturesOpen} aria-controls="member-feature-extra" onClick={() => setMemberFeaturesOpen((open) => !open)}>{memberFeaturesOpen ? "Show fewer benefits" : "See more benefits"} <ChevronDown size={16} aria-hidden="true" /></button>
+                  {!memberFeaturesOpen && <button className="membership-link" type="button" aria-expanded={false} aria-controls="member-feature-extra" onClick={() => setMemberFeaturesOpen(true)}>See more benefits <ChevronDown size={16} aria-hidden="true" /></button>}
                   <ul className="member-feature-extra" id="member-feature-extra" hidden={!memberFeaturesOpen}>{MEMBER_FEATURES.slice(3).map((feature) => <li key={feature}><Check size={15} aria-hidden="true" /><span>{feature}</span></li>)}</ul>
                   {memberFeaturesOpen && <p>You can keep using Brick Label Studio without an account. Labels then stay on this device only.</p>}
                 </div>
