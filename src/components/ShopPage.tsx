@@ -68,6 +68,8 @@ const SHOP_ITEMS: ShopItem[] = [
     blurb: "Keep small part groups together and easy to identify inside drawers or storage bins.",
     query: "reclosable clear poly bags assorted sizes",
     icon: Package,
+    image: "/supplies/bags.jpg",
+    imageAlt: "Clear reclosable poly bags",
   },
   {
     id: "adhesive-label-sleeves",
