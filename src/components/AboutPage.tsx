@@ -19,7 +19,7 @@ const CREATOR_INTRO =
 const SORTING_TEXT =
   "If you’re sorting a collection of your own—whether it’s a few desktop bins, a wall of drawers, or a warehouse full of BrickLink stock—I hope you find it useful and that it saves you some serious time.";
 const FEEDBACK_TEXT =
-  "Feedback, bug reports, and feature ideas are always welcome at bricklabelstudio@gmail.com. Thanks for stopping by and giving it a spin! I’d love to keep Brick Label Studio completely free—and for now, it is. That said, web hosting and database servers cost money, and as the site grows, I can see those costs adding up very quickly. If this tool saves you time organizing your collection, please tell a friend, and consider tossing a few bucks in the tip jar to help keep the servers running, cover hosting costs, fund new features, and continue improving development!";
+  "Feedback, bug reports, and feature ideas are always welcome at bricklabelstudio@gmail.com. Thanks for stopping by and giving it a spin!";
 const DISCLAIMER_BODY =
   'Brick Label Studio is an independent project built by a fan, for fans—it is not affiliated with, authorized, or endorsed by the LEGO Group. LEGO® and the Brick and Knob configurations are trademarks of the LEGO Group. This tool is provided free of charge and "as is," without guarantees or warranties of any kind (so please double-check your print alignment before running a full sheet!).';
 
@@ -107,7 +107,8 @@ export default function AboutPage({ embedded = false, admin = false, splashStyle
                 </EditableText>
               </span>
             </p>
-            <p>
+            <h2 className="text-[23px] font-semibold tracking-tight text-[#186bb0]">Share your thoughts</h2>
+            <div>
               <EditableText page="about" k="feedback" fallback={FEEDBACK_TEXT}>
                 Feedback, bug reports, and feature ideas are always welcome at{" "}
                 <a
@@ -117,8 +118,11 @@ export default function AboutPage({ embedded = false, admin = false, splashStyle
                   {SUPPORT_EMAIL}
                 </a>
                 . Thanks for stopping by and giving it a spin!
-                <br />
-                <br />
+              </EditableText>
+            </div>
+            <h2 className="text-[23px] font-semibold tracking-tight text-[#186bb0]">Help Support This Project</h2>
+            <p>
+              <EditableText page="about" k="supportIntro" fallback="I’d love to keep Brick Label Studio completely free—and for now, it is. That said, web hosting and database servers cost money, and as the site grows, I can see those costs adding up very quickly. If this tool saves you time organizing your collection, please tell a friend, and consider tossing a few bucks in the tip jar to help keep the servers running, cover hosting costs, fund new features, and continue improving development!">
                 I’d love to keep Brick Label Studio completely free—and for now, it is. That said, web hosting and database servers cost money, and as the site grows, I can see those costs adding up <em className="font-semibold italic text-zinc-900">very quickly</em>. If this tool saves you time organizing your collection, please tell a friend, and consider tossing a few bucks in the tip jar to help keep the servers running, cover hosting costs, fund new features, and continue improving development!
               </EditableText>
             </p>
