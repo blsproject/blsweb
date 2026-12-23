@@ -76,6 +76,8 @@ const SHOP_ITEMS: ShopItem[] = [
     blurb: "Clear adhesive pockets hold replaceable paper labels on drawers, bins, and cases.",
     query: "clear adhesive label holder sleeves slide in",
     icon: Tag,
+    image: "/supplies/label-hoder2.avif",
+    imageAlt: "Clear slide-in adhesive label sleeves",
   },
   {
     id: "cardstock",
@@ -94,6 +96,8 @@ const SHOP_ITEMS: ShopItem[] = [
     blurb: "Separate mixed small parts into manageable groups while sorting or cleaning up.",
     query: "stackable sorting trays small parts sifter",
     icon: Layers,
+    image: "/supplies/sifters.jpg",
+    imageAlt: "Stackable sorting trays and sifters",
   },
   {
     id: "drawer-organizers",
@@ -102,6 +106,8 @@ const SHOP_ITEMS: ShopItem[] = [
     blurb: "Create flexible compartments for parts that need their own space within a larger drawer.",
     query: "small parts drawer organizer tray adjustable dividers",
     icon: Boxes,
+    image: "/supplies/dividers.jpg",
+    imageAlt: "Drawer dividers and organizer trays",
   },
   {
     id: "parts-picking-tools",
