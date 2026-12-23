@@ -248,12 +248,11 @@ export default function SplashPage() {
           <div className="about-splash-inner">
             <div className="about-joe-card">
               <img src="/bls-joe-label-maker.png" alt="Joe, Brick Label Studio's creator, holding a label maker" width="448" height="600" loading="lazy" />
-              <div className="about-joe-note"><strong>Hey, I’m Joe.</strong><span>I built Brick Label Studio to make sorting my own bricks faster—and I hope it saves you some time, too.</span></div>
             </div>
             <div className="about-splash-copy">
               <p className="eyebrow">ABOUT BRICK LABEL STUDIO</p>
               <h2 id="about-splash-title">Made by a builder,<br />for builders.</h2>
-              <p>Brick Label Studio is a free, indie label maker designed for LEGO® builders, collectors, and sorters. Create, customize, and batch-print sharp storage labels for any setup—from a handful of desktop bins to an entire sorting wall or BrickLink store.</p>
+              <p>Hey, I’m Joe. I built Brick Label Studio to make sorting my own bricks faster—and I hope it saves you some time, too.</p>
               <p>Whatever size your collection is, the goal is simple: spend less time digging for a piece and more time building.</p>
               <a className="button-primary about-learn-more" href="/about">Learn more about this project <ArrowRight size={17} /></a>
               <div className="about-splash-stats" aria-label="Brick Label Studio at a glance">

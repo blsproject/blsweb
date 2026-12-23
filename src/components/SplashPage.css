@@ -147,7 +147,7 @@ html:has(.splash-page){background:#fff}
 
 .about-splash{padding:72px 42px;background:#f8f5ef}
 .about-splash-inner{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(300px,.78fr) minmax(0,1.2fr);gap:76px;align-items:start}
-.about-joe-card{position:relative;min-height:500px;display:flex;align-items:center;justify-content:center;overflow:hidden;border:1px solid #d6e3ed;border-radius:28px;background:linear-gradient(145deg,#eaf3f8,#f4f2ec)}
+.about-joe-card{position:relative;min-height:500px;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .about-joe-card>img{display:block;width:min(78%,360px);height:430px;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 16px 18px #1b33401c)}
 .about-free-pill{position:absolute;top:20px;left:20px;z-index:1;padding:9px 14px;border:1px solid #e1eaf0;border-radius:999px;background:#fff;color:#135f9e;font-size:11px;font-weight:700;box-shadow:0 4px 10px #18324a0b}
 .about-joe-note{position:absolute;right:15px;bottom:15px;width:min(260px,70%);display:grid;gap:4px;padding:14px 16px;border:1px solid #e5ded2;border-radius:14px;background:#fffdfa;box-shadow:0 10px 24px #18324a18}
