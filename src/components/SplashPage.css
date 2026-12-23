@@ -160,7 +160,7 @@ html:has(.splash-page){background:#fff}
 .about-splash-stats div{display:grid;gap:3px}
 .about-splash-stats strong{color:#135f9e;font-size:24px;font-weight:800;line-height:1}
 .about-splash-stats span{color:#687584;font-size:11px}
-.about-support-card{display:grid;grid-template-columns:68px minmax(0,1fr) auto;gap:20px;align-items:center;margin-top:28px;padding:20px 22px;border:1px solid #cbdff0;border-radius:18px;background:linear-gradient(135deg,#f2f8fd 0%,#fffdfa 72%);box-shadow:0 12px 28px #18324a12}
+.about-support-card{grid-column:1 / -1;display:grid;grid-template-columns:68px minmax(0,1fr) auto;gap:20px;align-items:center;margin-top:0;padding:20px 22px;border:1px solid #cbdff0;border-radius:18px;background:linear-gradient(135deg,#f2f8fd 0%,#fffdfa 72%);box-shadow:0 12px 28px #18324a12}
 .about-support-card>img{width:58px;height:82px;object-fit:contain;object-position:center bottom}
 .about-support-card>div{display:grid;gap:7px}
 .about-support-card strong{color:#183c5d;font-size:18px;line-height:1.25}

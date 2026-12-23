@@ -262,11 +262,11 @@ export default function SplashPage() {
                 <div><strong>20+</strong><span>print profiles</span></div>
                 <div><strong>$0</strong><span>to use</span></div>
               </div>
-              <div className="about-support-card">
-                <img src="/bls-donate-joe-transparent.png" alt="" width="448" height="600" loading="lazy" />
-                <div><strong>Brick Label Studio is free to use</strong><span>Hosting and ongoing upkeep still cost money. If the studio has helped you organize your collection, you can support its continued upkeep by buying Joe a coffee. Every contribution helps keep it available to builders.</span></div>
-                <a href="https://buymeacoffee.com/bricklabelstudio" target="_blank" rel="noreferrer">Support this project</a>
-              </div>
+            </div>
+            <div className="about-support-card">
+              <img src="/bls-donate-joe-transparent.png" alt="" width="448" height="600" loading="lazy" />
+              <div><strong>Brick Label Studio is free to use</strong><span>Hosting and ongoing upkeep still cost money. If the studio has helped you organize your collection, you can support its continued upkeep by buying Joe a coffee. Every contribution helps keep it available to builders.</span></div>
+              <a href="https://buymeacoffee.com/bricklabelstudio" target="_blank" rel="noreferrer">Support this project</a>
             </div>
           </div>
         </section>
