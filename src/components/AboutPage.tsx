@@ -117,23 +117,25 @@ export default function AboutPage({ embedded = false, admin = false, splashStyle
               </EditableText>
             </div>
             <h2 id="looking-ahead" className="text-[23px] font-semibold tracking-tight text-[#186bb0]">Help support this project</h2>
-            <div className="flow-root">
-            <EditableImage
-              page="about"
-              k="supportArt"
-              src="/bls-donate-joe-transparent.png"
-              alt="Illustration supporting the Studio Tip Jar"
-              width={448}
-              height={600}
-              wrapperClassName="float-left mb-3 mr-5 mt-1 sm:mr-7"
-              className="h-auto w-20 object-contain sm:w-[130px]"
-            />
+            <div>
             <p>
               <EditableText page="about" k="supportIntro" fallback="I’d love to keep Brick Label Studio completely free—and for now, it is. That said, web hosting and database servers cost money, and as the site grows, I can see those costs adding up very quickly. If this tool saves you time organizing your collection, please tell a friend, and consider tossing a few bucks in the tip jar to help keep the servers running, cover hosting costs, fund new features, and continue improving development!">
                 I’d love to keep Brick Label Studio completely free—and for now, it is. That said, web hosting and database servers cost money, and as the site grows, I can see those costs adding up <em className="font-semibold italic text-zinc-900">very quickly</em>. If this tool saves you time organizing your collection, please tell a friend, and consider tossing a few bucks in the tip jar to help keep the servers running, cover hosting costs, fund new features, and continue improving development!
               </EditableText>
             </p>
-            <SupportActions className="mt-5" tipJarClassName={splashStyled ? "about-tip-jar-button" : ""} />
+            <div className="mt-5 flex items-center gap-4 sm:gap-6">
+              <EditableImage
+                page="about"
+                k="supportArt"
+                src="/bls-donate-joe-transparent.png"
+                alt="Illustration supporting the Studio Tip Jar"
+                width={448}
+                height={600}
+                wrapperClassName="shrink-0"
+                className="h-auto w-16 object-contain sm:w-[84px]"
+              />
+              <SupportActions tipJarClassName={splashStyled ? "about-tip-jar-button" : ""} />
+            </div>
             </div>
           </div>
         </div>
