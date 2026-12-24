@@ -64,6 +64,7 @@ const howSteps = [
     ],
   },
 ];
+const QUOTE_TEXT = "I didn't have sticker sheets or a label maker—just regular copy paper, scissors, and clear tape. In a few minutes, every drawer on my small sorting wall was labeled. This is great. Thank you!";
 function BrandMark({ light = false }: { light?: boolean }) {
   const logo = light ? "/bls-header-logo-transparent.png" : "/bls-header-logo-b-transparent.png";
   return <a className="splash-brand" href={SITE_URL} aria-label="Brick Label Studio home"><img src={logo} alt="Brick Label Studio" width="600" height="150" /></a>;
@@ -71,6 +72,7 @@ function BrandMark({ light = false }: { light?: boolean }) {
 
 export default function SplashPage() {
   const [step, setStep] = useState(0);
+  const quoteVariant = typeof window !== "undefined" ? new URLSearchParams(window.location.search).get("quote") : null;
   const [selectedStock, setSelectedStock] = useState<Output>("tape");
   const [tapeDetailsOpen, setTapeDetailsOpen] = useState(false);
   const [averyDetailsOpen, setAveryDetailsOpen] = useState(false);
@@ -213,13 +215,36 @@ export default function SplashPage() {
             </div>
           </div>
         </section>
-        <section className="testimonial-section" aria-label="Builder testimonial">
+        {/* TEMP quote layout preview: ?quote=2..6 */}
+        {quoteVariant === "1" || !quoteVariant ? <section className="testimonial-section" aria-label="Builder testimonial">
           <blockquote className="builder-testimonial">
             <span className="testimonial-mark" aria-hidden="true">“</span>
-            <p>I didn't have sticker sheets or a label maker—just regular copy paper, scissors, and clear tape. In a few minutes, every drawer on my small sorting wall was labeled. This is great. Thank you!</p>
+            <p>{QUOTE_TEXT}</p>
             <footer>Kayla R. <span>· Weekend Builder</span></footer>
           </blockquote>
-        </section>
+        </section> : <section className={`tq tq-${quoteVariant}`} aria-label="Builder testimonial">
+          {quoteVariant === "2" && <blockquote className="tq-inner">
+            <div className="tq-side"><span className="tq-mark" aria-hidden="true">“</span><footer><strong>Kayla R.</strong><span>Weekend Builder</span></footer></div>
+            <p>{QUOTE_TEXT}</p>
+          </blockquote>}
+          {quoteVariant === "3" && <blockquote className="tq-inner">
+            <span className="tq-mark" aria-hidden="true">“</span>
+            <p>{QUOTE_TEXT}</p>
+            <footer><span className="tq-avatar" aria-hidden="true">K</span><span><strong>Kayla R.</strong><small>Weekend Builder</small></span></footer>
+          </blockquote>}
+          {quoteVariant === "4" && <blockquote className="tq-inner">
+            <div className="tq-tape"><span className="tq-brick" aria-hidden="true"><i /><i /></span><p>{QUOTE_TEXT}</p></div>
+            <footer><strong>Kayla R.</strong> · Weekend Builder</footer>
+          </blockquote>}
+          {quoteVariant === "5" && <blockquote className="tq-inner">
+            <p>{QUOTE_TEXT}</p>
+            <footer>— Kayla R., <span>Weekend Builder</span></footer>
+          </blockquote>}
+          {quoteVariant === "6" && <blockquote className="tq-inner">
+            <div className="tq-bubble"><p>{QUOTE_TEXT}</p></div>
+            <footer><span className="tq-avatar" aria-hidden="true">K</span><span><strong>Kayla R.</strong><small>Weekend Builder</small></span></footer>
+          </blockquote>}
+        </section>}
 
 
         <section className="membership-section" id="membership">
