@@ -116,12 +116,25 @@ export default function AboutPage({ embedded = false, admin = false, splashStyle
                 . Thanks for stopping by and giving it a spin!
               </EditableText>
             </div>
-            <h2 className="text-[23px] font-semibold tracking-tight text-[#186bb0]">Help Support This Project</h2>
+            <h2 id="looking-ahead" className="text-[23px] font-semibold tracking-tight text-[#186bb0]">Help support this project</h2>
+            <div className="flow-root">
+            <EditableImage
+              page="about"
+              k="supportArt"
+              src="/bls-donate-joe-transparent.png"
+              alt="Illustration supporting the Studio Tip Jar"
+              width={448}
+              height={600}
+              wrapperClassName="float-left mb-3 mr-5 mt-1 sm:mr-7"
+              className="h-auto w-20 object-contain sm:w-[130px]"
+            />
             <p>
               <EditableText page="about" k="supportIntro" fallback="I’d love to keep Brick Label Studio completely free—and for now, it is. That said, web hosting and database servers cost money, and as the site grows, I can see those costs adding up very quickly. If this tool saves you time organizing your collection, please tell a friend, and consider tossing a few bucks in the tip jar to help keep the servers running, cover hosting costs, fund new features, and continue improving development!">
                 I’d love to keep Brick Label Studio completely free—and for now, it is. That said, web hosting and database servers cost money, and as the site grows, I can see those costs adding up <em className="font-semibold italic text-zinc-900">very quickly</em>. If this tool saves you time organizing your collection, please tell a friend, and consider tossing a few bucks in the tip jar to help keep the servers running, cover hosting costs, fund new features, and continue improving development!
               </EditableText>
             </p>
+            <SupportActions className="mt-5" tipJarClassName={splashStyled ? "about-tip-jar-button" : ""} />
+            </div>
           </div>
         </div>
 
@@ -209,25 +222,6 @@ export default function AboutPage({ embedded = false, admin = false, splashStyle
         />
           </>
         )}
-
-        <section aria-labelledby="looking-ahead" className={cn("mt-12 flow-root sm:mt-14 sm:grid sm:grid-cols-[180px_1fr] sm:items-center sm:gap-8", splashStyled && "about-support-callout")}>
-        <span className="block sm:col-start-1 sm:row-start-1 sm:float-none sm:m-0 sm:w-full sm:max-w-[180px] sm:justify-self-center">
-          <EditableImage
-            page="about"
-            k="supportArt"
-            src="/bls-donate-joe-transparent.png"
-            alt="Illustration supporting the Studio Tip Jar"
-            width={448}
-            height={600}
-            wrapperClassName="block"
-            className="float-left mb-2 mr-4 mt-1 h-auto w-24 object-contain sm:float-none sm:m-0 sm:w-full"
-          />
-        </span>
-        <div className="sm:col-start-2 sm:row-start-1">
-        <h2 id="looking-ahead" className={splashStyled ? "about-support-heading" : "text-[20px] font-semibold tracking-tight text-zinc-900 sm:text-[23px]"}>Help Support This Project</h2>
-        <SupportActions className="mt-6" tipJarClassName={splashStyled ? "about-tip-jar-button" : ""} />
-        </div>
-        </section>
 
         <h2 className={splashStyled ? "about-kudos-heading" : "mt-12 text-[20px] font-semibold tracking-tight text-zinc-900 sm:mt-14 sm:text-[23px]"}>
           Kudos &amp; Acknowledgements
